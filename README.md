@@ -13,4 +13,4 @@ automatic ordering.
 ## Running tests
 ```bash
 composer install
-vendor/bin/phpunit```
+vendor/bin/phpunit
